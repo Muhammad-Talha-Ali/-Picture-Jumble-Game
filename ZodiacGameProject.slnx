@@ -1,0 +1,12 @@
+﻿<Solution>
+  <Project Path="Assembly-CSharp-firstpass.csproj" />
+  <Project Path="Assembly-CSharp.csproj" />
+  <Project Path="NativeCamera.Runtime.csproj" />
+  <Project Path="NativeShare.Editor.csproj" />
+  <Project Path="Assembly-CSharp-Editor-firstpass.csproj" />
+  <Project Path="NativeGallery.Editor.csproj" />
+  <Project Path="DOTween.Modules.csproj" />
+  <Project Path="NativeGallery.Runtime.csproj" />
+  <Project Path="NativeCamera.Editor.csproj" />
+  <Project Path="NativeShare.Runtime.csproj" />
+</Solution>

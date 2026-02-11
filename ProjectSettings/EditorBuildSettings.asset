@@ -1,0 +1,53 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/MainHomeScene.unity
+    guid: 97794f3d43e8d3942b9079c8e45ed81a
+  - enabled: 0
+    path: Assets/Slide Puzzle Game Template/Scenes/PictureJumble2.unity
+    guid: 2bb877780638f5d439636bdd31a2537b
+  - enabled: 1
+    path: Assets/Scenes/Puzzle/PictureJumbleGameScene.unity
+    guid: 4ffa2044c507ef946979795525a0c59e
+  - enabled: 0
+    path: Assets/Scenes/Pair Matching/PairMatchHomeScene.unity
+    guid: 8fe172014905dac488775080e809f7bc
+  - enabled: 1
+    path: Assets/Scenes/Pair Matching/PairMatchGameScene.unity
+    guid: 4701f46fda45adb4baca5639f3082cec
+  - enabled: 0
+    path: Assets/Scenes/Reveal/RevealHomeScene.unity
+    guid: 2aaa004591c18d64eb3e34360dd33436
+  - enabled: 0
+    path: Assets/Scenes/Reveal/RevealGameScene.unity
+    guid: be67eae31f7c5b044af9dca4ad853b7f
+  - enabled: 1
+    path: Assets/Scenes/Reveal/COPY_RevealGameScene.unity
+    guid: 67462939e8bb0014ba1f33a046957273
+  - enabled: 0
+    path: Assets/Scenes/Peg-Solitaire/Peg-SolitaireHomeScene.unity
+    guid: 964a89d14c87cad4f90b8d2c662c129e
+  - enabled: 1
+    path: Assets/Scenes/Peg-Solitaire/Peg-SolitaireGameScene.unity
+    guid: ac17f406e4c0b7e46b554e7c69ff6bd9
+  - enabled: 0
+    path: Assets/Scenes/InitScene.unity
+    guid: 9627ac2c0eb9ea5428e253fe9a608656
+  - enabled: 0
+    path: Assets/Scenes/LevelScene_demurus.unity
+    guid: 2cda990e2423bbf4892e6590ba056729
+  - enabled: 0
+    path: Assets/Slide Puzzle Game Template/Scenes/Puzzle1.unity
+    guid: c19f4ee4489357b4eb29699251c173d4
+  - enabled: 0
+    path: Assets/Slide Puzzle Game Template/Scenes/Puzzle2.unity
+    guid: a4fa89b144a66944da33781fe29357c6
+  - enabled: 1
+    path: Assets/Scenes/Reveal/Reveal Challenge.unity
+    guid: 14e41342fdb5d544abe75c4f4fce5996
+  m_configObjects: {}

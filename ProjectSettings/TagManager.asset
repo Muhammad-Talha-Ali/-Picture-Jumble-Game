@@ -1,0 +1,74 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 2
+  tags:
+  - PuzzleButton
+  - armoredBrick
+  - blueBrick
+  - purpleBrick
+  - Ball
+  - Paddle
+  - DeadZone
+  - BallSpeedDown
+  - BallSpeedUp
+  - PaddleGrow
+  - PaddleShrink
+  - SuperBall
+  - Brick
+  - BallMultiplier
+  - ExtraLife
+  - Sticky
+  - Wall
+  - Laser
+  - LaserPowerUp
+  - CarpetBombPowerUp
+  - CarpetBomb
+  - RubberSheildPowerUp
+  - RubberSheild
+  - LevelWarp
+  - PadSpeedUp
+  - Key
+  - PuzzlePiece
+  - Stretch
+  - DoubleStretch
+  - TrippleStretch
+  - HomingMissile
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - 
+  - Water
+  - UI
+  - Ball
+  - Wall
+  - Paddle
+  - Laser
+  - CarpetBomb
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0

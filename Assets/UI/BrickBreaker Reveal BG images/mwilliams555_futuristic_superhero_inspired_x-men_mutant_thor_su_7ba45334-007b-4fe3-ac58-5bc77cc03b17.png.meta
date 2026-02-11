@@ -1,0 +1,647 @@
+fileFormatVersion: 2
+guid: 7d250b27022c35d439a7bb0c413c57c4
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1753355237062357660
+    second: mwilliams555_futuristic_superhero_inspired_x-men_mutant_thor_su_7ba45334-007b-4fe3-ac58-5bc77cc03b17_0
+  - first:
+      213: -8542947536428604672
+    second: mwilliams555_futuristic_superhero_inspired_x-men_mutant_thor_su_7ba45334-007b-4fe3-ac58-5bc77cc03b17_1
+  - first:
+      213: 1471083117593772204
+    second: mwilliams555_futuristic_superhero_inspired_x-men_mutant_thor_su_7ba45334-007b-4fe3-ac58-5bc77cc03b17_2
+  - first:
+      213: 654215694395246845
+    second: mwilliams555_futuristic_superhero_inspired_x-men_mutant_thor_su_7ba45334-007b-4fe3-ac58-5bc77cc03b17_3
+  - first:
+      213: 7022704472282710521
+    second: mwilliams555_futuristic_superhero_inspired_x-men_mutant_thor_su_7ba45334-007b-4fe3-ac58-5bc77cc03b17_4
+  - first:
+      213: 2954314244674124836
+    second: mwilliams555_futuristic_superhero_inspired_x-men_mutant_thor_su_7ba45334-007b-4fe3-ac58-5bc77cc03b17_5
+  - first:
+      213: -2196786632510336067
+    second: mwilliams555_futuristic_superhero_inspired_x-men_mutant_thor_su_7ba45334-007b-4fe3-ac58-5bc77cc03b17_6
+  - first:
+      213: 6003819537113315123
+    second: mwilliams555_futuristic_superhero_inspired_x-men_mutant_thor_su_7ba45334-007b-4fe3-ac58-5bc77cc03b17_7
+  - first:
+      213: 2395392478615227165
+    second: mwilliams555_futuristic_superhero_inspired_x-men_mutant_thor_su_7ba45334-007b-4fe3-ac58-5bc77cc03b17_8
+  - first:
+      213: 1536947455556776347
+    second: mwilliams555_futuristic_superhero_inspired_x-men_mutant_thor_su_7ba45334-007b-4fe3-ac58-5bc77cc03b17_9
+  - first:
+      213: -7671875479777429070
+    second: mwilliams555_futuristic_superhero_inspired_x-men_mutant_thor_su_7ba45334-007b-4fe3-ac58-5bc77cc03b17_10
+  - first:
+      213: -3416794845371138865
+    second: mwilliams555_futuristic_superhero_inspired_x-men_mutant_thor_su_7ba45334-007b-4fe3-ac58-5bc77cc03b17_11
+  - first:
+      213: 5850406158687268609
+    second: mwilliams555_futuristic_superhero_inspired_x-men_mutant_thor_su_7ba45334-007b-4fe3-ac58-5bc77cc03b17_12
+  - first:
+      213: -6197305915734855180
+    second: mwilliams555_futuristic_superhero_inspired_x-men_mutant_thor_su_7ba45334-007b-4fe3-ac58-5bc77cc03b17_13
+  - first:
+      213: -3840084638898412983
+    second: mwilliams555_futuristic_superhero_inspired_x-men_mutant_thor_su_7ba45334-007b-4fe3-ac58-5bc77cc03b17_14
+  - first:
+      213: -7658212787911159617
+    second: mwilliams555_futuristic_superhero_inspired_x-men_mutant_thor_su_7ba45334-007b-4fe3-ac58-5bc77cc03b17_15
+  - first:
+      213: 8123586222997333505
+    second: mwilliams555_futuristic_superhero_inspired_x-men_mutant_thor_su_7ba45334-007b-4fe3-ac58-5bc77cc03b17_16
+  - first:
+      213: -9147764673282691056
+    second: mwilliams555_futuristic_superhero_inspired_x-men_mutant_thor_su_7ba45334-007b-4fe3-ac58-5bc77cc03b17_17
+  - first:
+      213: -5631237711030104639
+    second: mwilliams555_futuristic_superhero_inspired_x-men_mutant_thor_su_7ba45334-007b-4fe3-ac58-5bc77cc03b17_18
+  - first:
+      213: 9188367185209359169
+    second: mwilliams555_futuristic_superhero_inspired_x-men_mutant_thor_su_7ba45334-007b-4fe3-ac58-5bc77cc03b17_19
+  externalObjects: {}
+  serializedVersion: 12
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+  isReadable: 1
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMasterTextureLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: iPhone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Server
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: mwilliams555_futuristic_superhero_inspired_x-men_mutant_thor_su_7ba45334-007b-4fe3-ac58-5bc77cc03b17_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 764
+        width: 171
+        height: 260
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c923c266c4b255810800000000000000
+      internalID: 1753355237062357660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mwilliams555_futuristic_superhero_inspired_x-men_mutant_thor_su_7ba45334-007b-4fe3-ac58-5bc77cc03b17_1
+      rect:
+        serializedVersion: 2
+        x: 171
+        y: 764
+        width: 171
+        height: 260
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 003ef546a7a517980800000000000000
+      internalID: -8542947536428604672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mwilliams555_futuristic_superhero_inspired_x-men_mutant_thor_su_7ba45334-007b-4fe3-ac58-5bc77cc03b17_2
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 764
+        width: 170
+        height: 260
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ca040432d465a6410800000000000000
+      internalID: 1471083117593772204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mwilliams555_futuristic_superhero_inspired_x-men_mutant_thor_su_7ba45334-007b-4fe3-ac58-5bc77cc03b17_3
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 764
+        width: 257
+        height: 260
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: df80ae635bd341900800000000000000
+      internalID: 654215694395246845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mwilliams555_futuristic_superhero_inspired_x-men_mutant_thor_su_7ba45334-007b-4fe3-ac58-5bc77cc03b17_4
+      rect:
+        serializedVersion: 2
+        x: 769
+        y: 764
+        width: 255
+        height: 260
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9f145f87288a57160800000000000000
+      internalID: 7022704472282710521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mwilliams555_futuristic_superhero_inspired_x-men_mutant_thor_su_7ba45334-007b-4fe3-ac58-5bc77cc03b17_5
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 512
+        width: 172
+        height: 252
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 42c7da42725dff820800000000000000
+      internalID: 2954314244674124836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mwilliams555_futuristic_superhero_inspired_x-men_mutant_thor_su_7ba45334-007b-4fe3-ac58-5bc77cc03b17_6
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 512
+        width: 169
+        height: 252
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: db315e162327381e0800000000000000
+      internalID: -2196786632510336067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mwilliams555_futuristic_superhero_inspired_x-men_mutant_thor_su_7ba45334-007b-4fe3-ac58-5bc77cc03b17_7
+      rect:
+        serializedVersion: 2
+        x: 341
+        y: 512
+        width: 171
+        height: 252
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 33770353f0ad15350800000000000000
+      internalID: 6003819537113315123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mwilliams555_futuristic_superhero_inspired_x-men_mutant_thor_su_7ba45334-007b-4fe3-ac58-5bc77cc03b17_8
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 512
+        width: 257
+        height: 252
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d1bc08994c42e3120800000000000000
+      internalID: 2395392478615227165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mwilliams555_futuristic_superhero_inspired_x-men_mutant_thor_su_7ba45334-007b-4fe3-ac58-5bc77cc03b17_9
+      rect:
+        serializedVersion: 2
+        x: 769
+        y: 512
+        width: 255
+        height: 252
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b91f6e65195545510800000000000000
+      internalID: 1536947455556776347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mwilliams555_futuristic_superhero_inspired_x-men_mutant_thor_su_7ba45334-007b-4fe3-ac58-5bc77cc03b17_10
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 257
+        width: 171
+        height: 255
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2b936d206e5088590800000000000000
+      internalID: -7671875479777429070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mwilliams555_futuristic_superhero_inspired_x-men_mutant_thor_su_7ba45334-007b-4fe3-ac58-5bc77cc03b17_11
+      rect:
+        serializedVersion: 2
+        x: 171
+        y: 257
+        width: 171
+        height: 255
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fcc744be03b1590d0800000000000000
+      internalID: -3416794845371138865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mwilliams555_futuristic_superhero_inspired_x-men_mutant_thor_su_7ba45334-007b-4fe3-ac58-5bc77cc03b17_12
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 257
+        width: 170
+        height: 255
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 10fef409761d03150800000000000000
+      internalID: 5850406158687268609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mwilliams555_futuristic_superhero_inspired_x-men_mutant_thor_su_7ba45334-007b-4fe3-ac58-5bc77cc03b17_13
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 257
+        width: 255
+        height: 255
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4f17238ba1fbef9a0800000000000000
+      internalID: -6197305915734855180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mwilliams555_futuristic_superhero_inspired_x-men_mutant_thor_su_7ba45334-007b-4fe3-ac58-5bc77cc03b17_14
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 257
+        width: 256
+        height: 255
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 942a607dd5745bac0800000000000000
+      internalID: -3840084638898412983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mwilliams555_futuristic_superhero_inspired_x-men_mutant_thor_su_7ba45334-007b-4fe3-ac58-5bc77cc03b17_15
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 171
+        height: 257
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fb0933a5b0098b590800000000000000
+      internalID: -7658212787911159617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mwilliams555_futuristic_superhero_inspired_x-men_mutant_thor_su_7ba45334-007b-4fe3-ac58-5bc77cc03b17_16
+      rect:
+        serializedVersion: 2
+        x: 171
+        y: 0
+        width: 170
+        height: 257
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 106630411a6ccb070800000000000000
+      internalID: 8123586222997333505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mwilliams555_futuristic_superhero_inspired_x-men_mutant_thor_su_7ba45334-007b-4fe3-ac58-5bc77cc03b17_17
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 0
+        width: 170
+        height: 257
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0103e102f7c9c0180800000000000000
+      internalID: -9147764673282691056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mwilliams555_futuristic_superhero_inspired_x-men_mutant_thor_su_7ba45334-007b-4fe3-ac58-5bc77cc03b17_18
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 255
+        height: 257
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1cd444c2323d9d1b0800000000000000
+      internalID: -5631237711030104639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mwilliams555_futuristic_superhero_inspired_x-men_mutant_thor_su_7ba45334-007b-4fe3-ac58-5bc77cc03b17_19
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 0
+        width: 256
+        height: 257
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 14b724cd543a38f70800000000000000
+      internalID: 9188367185209359169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      mwilliams555_futuristic_superhero_inspired_x-men_mutant_thor_su_7ba45334-007b-4fe3-ac58-5bc77cc03b17_0: 1753355237062357660
+      mwilliams555_futuristic_superhero_inspired_x-men_mutant_thor_su_7ba45334-007b-4fe3-ac58-5bc77cc03b17_1: -8542947536428604672
+      mwilliams555_futuristic_superhero_inspired_x-men_mutant_thor_su_7ba45334-007b-4fe3-ac58-5bc77cc03b17_10: -7671875479777429070
+      mwilliams555_futuristic_superhero_inspired_x-men_mutant_thor_su_7ba45334-007b-4fe3-ac58-5bc77cc03b17_11: -3416794845371138865
+      mwilliams555_futuristic_superhero_inspired_x-men_mutant_thor_su_7ba45334-007b-4fe3-ac58-5bc77cc03b17_12: 5850406158687268609
+      mwilliams555_futuristic_superhero_inspired_x-men_mutant_thor_su_7ba45334-007b-4fe3-ac58-5bc77cc03b17_13: -6197305915734855180
+      mwilliams555_futuristic_superhero_inspired_x-men_mutant_thor_su_7ba45334-007b-4fe3-ac58-5bc77cc03b17_14: -3840084638898412983
+      mwilliams555_futuristic_superhero_inspired_x-men_mutant_thor_su_7ba45334-007b-4fe3-ac58-5bc77cc03b17_15: -7658212787911159617
+      mwilliams555_futuristic_superhero_inspired_x-men_mutant_thor_su_7ba45334-007b-4fe3-ac58-5bc77cc03b17_16: 8123586222997333505
+      mwilliams555_futuristic_superhero_inspired_x-men_mutant_thor_su_7ba45334-007b-4fe3-ac58-5bc77cc03b17_17: -9147764673282691056
+      mwilliams555_futuristic_superhero_inspired_x-men_mutant_thor_su_7ba45334-007b-4fe3-ac58-5bc77cc03b17_18: -5631237711030104639
+      mwilliams555_futuristic_superhero_inspired_x-men_mutant_thor_su_7ba45334-007b-4fe3-ac58-5bc77cc03b17_19: 9188367185209359169
+      mwilliams555_futuristic_superhero_inspired_x-men_mutant_thor_su_7ba45334-007b-4fe3-ac58-5bc77cc03b17_2: 1471083117593772204
+      mwilliams555_futuristic_superhero_inspired_x-men_mutant_thor_su_7ba45334-007b-4fe3-ac58-5bc77cc03b17_3: 654215694395246845
+      mwilliams555_futuristic_superhero_inspired_x-men_mutant_thor_su_7ba45334-007b-4fe3-ac58-5bc77cc03b17_4: 7022704472282710521
+      mwilliams555_futuristic_superhero_inspired_x-men_mutant_thor_su_7ba45334-007b-4fe3-ac58-5bc77cc03b17_5: 2954314244674124836
+      mwilliams555_futuristic_superhero_inspired_x-men_mutant_thor_su_7ba45334-007b-4fe3-ac58-5bc77cc03b17_6: -2196786632510336067
+      mwilliams555_futuristic_superhero_inspired_x-men_mutant_thor_su_7ba45334-007b-4fe3-ac58-5bc77cc03b17_7: 6003819537113315123
+      mwilliams555_futuristic_superhero_inspired_x-men_mutant_thor_su_7ba45334-007b-4fe3-ac58-5bc77cc03b17_8: 2395392478615227165
+      mwilliams555_futuristic_superhero_inspired_x-men_mutant_thor_su_7ba45334-007b-4fe3-ac58-5bc77cc03b17_9: 1536947455556776347
+  spritePackingTag: 
+  pSDRemoveMatte: 0
+  pSDShowRemoveMatteOption: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

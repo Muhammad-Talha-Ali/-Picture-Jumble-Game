@@ -1,0 +1,4 @@
+repository "ZodiacGameProject@Zodiac_Entertainment@cloud"
+  path "/"
+    br "/main"
+    co "/main"
